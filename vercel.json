@@ -4,6 +4,16 @@
       "source": "/blog",
       "destination": "/blog.html",
       "permanent": false
+    },
+    {
+      "source": "/blog/2026-09-03-how-often-should-you-water-your-orlando-lawn-in-summer",
+      "destination": "/blog/2026-08-27-how-often-should-you-water-your-orlando-lawn-in-summer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-09-07-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
+      "destination": "/blog/2026-08-25-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
+      "permanent": true
     }
   ],
   "cleanUrls": true,

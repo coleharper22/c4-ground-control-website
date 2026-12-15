@@ -282,6 +282,7 @@
             align-items: center;
             justify-content: center;
             position: relative;
+            overflow: hidden;
         }
 
         .hero::before {
@@ -290,8 +291,8 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            width: 600px;
-            height: 600px;
+            width: min(600px, 90vw);
+            height: min(600px, 90vw);
             background: url('logo-full.jpg') center/contain no-repeat;
             opacity: 0.08;
             pointer-events: none;
@@ -301,11 +302,9 @@
         .hero-content {
             position: relative;
             z-index: 2;
-        }
             text-align: center;
             color: var(--text-light);
             padding: 2rem;
-            position: relative;
         }
 
         .hero::before {
@@ -1441,6 +1440,21 @@
         </div>
     </section>
 
+    <!-- Service Areas -->
+    <section class="about" id="service-areas">
+        <div class="container">
+            <div class="section-header">
+                <h2>Areas We <span>Serve</span></h2>
+                <p>Sod installation, irrigation and landscaping across Seminole and Orange County</p>
+            </div>
+            <p style="max-width:900px;margin:0 auto 1rem;text-align:center;line-height:1.7">
+                Based in Sanford, C4 Ground Control installs sod, builds and repairs irrigation systems, and designs landscapes for homeowners, builders and HOAs in
+                <strong>Sanford, Lake Mary, Winter Springs, Oviedo, Longwood, Altamonte Springs, Casselberry, Winter Park, Orlando</strong> and the surrounding Central Florida area.
+                Not sure if we cover your street? Call <a href="tel:+14079745864">(407) 974-5864</a> for a free estimate.
+            </p>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="contact" id="contact">
         <div class="section-header">
@@ -1515,7 +1529,7 @@
             <div class="footer-section">
                 <h3>Contact</h3>
                 <p>Orlando, FL</p>
-                <p>Phone: (407) 974-5864</p>
+                <p>Phone: <a href="tel:+14079745864" style="color:inherit">(407) 974-5864</a></p>
                 <p>Email: info@c4groundcontrol.com</p>
             </div>
             <div class="footer-section">
@@ -1694,5 +1708,13 @@
             }
         });
     </script>
+
+    <!-- Mobile tap-to-call button -->
+    <a id="c4-call-fab" href="tel:+14079745864" aria-label="Call C4 Ground Control">&#128222; Call (407) 974-5864</a>
+    <style>
+      #c4-call-fab{display:none;position:fixed;left:16px;width:calc(100% - 32px);box-sizing:border-box;margin:0;bottom:16px;z-index:9999;background:#2E8B3A;color:#fff;
+        font-weight:700;font-size:18px;text-align:center;padding:14px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+      @media (max-width:768px){#c4-call-fab{display:block}body{padding-bottom:76px}}
+    </style>
 </body>
 </html>

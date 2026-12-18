@@ -3,442 +3,306 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Join the C4 Ground Control team! Landscaping jobs in Orlando FL. Competitive pay, benefits, and growth opportunities. Now hiring experienced landscapers, irrigation techs, and crew leaders.">
-    <meta name="keywords" content="landscaping jobs Orlando, irrigation technician jobs Orlando, landscape crew jobs, landscaping careers Orlando FL, lawn care jobs Orlando">
+    <meta name="description" content="Work with C4 Ground Control - irrigation, sod and landscape install jobs in Orlando and Central Florida. Year-round work, real training, family-owned crew. Apply in 2 minutes.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://c4groundcontrol.com/careers.html">
-    
-    <title>Careers - Join Our Team | C4 Ground Control Orlando</title>
+    <link rel="canonical" href="https://c4groundcontrol.com/careers">
+    <meta property="og:title" content="Work With Us | C4 Ground Control">
+    <meta property="og:description" content="Irrigation, sod and landscape install jobs in Central Florida. Apply in 2 minutes.">
+    <meta property="og:image" content="https://c4groundcontrol.com/images/og-image.jpg">
+    <title>Work With Us - Landscaping & Irrigation Jobs in Orlando | C4 Ground Control</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --blue: #0D5CB8; --green: #006B3F; --dark: #1a1a1a; --darker: #0d0d0d; --gray: #6b7280; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; line-height: 1.6; color: #222; background: #fff; }
+        a { color: var(--blue); }
+        .container { max-width: 1150px; margin: 0 auto; padding: 0 1.5rem; }
 
-        :root {
-            --primary-blue: #0D5CB8;
-            --primary-green: #006B3F;
-            --dark-bg: #1a1a1a;
-            --darker-bg: #0d0d0d;
-            --text-light: #ffffff;
-            --text-gray: #a0a0a0;
-            --transition-smooth: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-        }
+        header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(26,26,26,.98); border-bottom: 1px solid rgba(255,255,255,.08); }
+        nav { max-width: 1250px; margin: 0 auto; padding: .8rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo img { height: 52px; border-radius: 6px; display: block; }
+        .nav-links { display: flex; gap: 1.8rem; list-style: none; align-items: center; }
+        .nav-links a { color: #fff; text-decoration: none; font-weight: 500; font-size: .95rem; }
+        .nav-links a:hover, .nav-links a.active { color: #4ade80; }
+        .cta-button { background: var(--blue); padding: .6rem 1.3rem; border-radius: 8px; }
+        .cta-button:hover { background: var(--green); color: #fff !important; }
+        .mobile-menu-toggle { display: none; background: none; border: 0; color: #fff; font-size: 1.8rem; cursor: pointer; }
 
-        html {
-            scroll-behavior: smooth;
-        }
+        .hero { position: relative; color: #fff; padding: 170px 0 90px; text-align: center;
+                background: linear-gradient(120deg, rgba(13,92,184,.88), rgba(0,107,63,.85)), url('images/team/team-cole-cale-tree.webp') center/cover no-repeat; }
+        .hero h1 { font-size: 3.2rem; font-weight: 800; line-height: 1.15; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 720px; margin: 0 auto 2rem; opacity: .95; }
+        .btn { display: inline-block; padding: .9rem 2rem; border-radius: 10px; font-weight: 600; text-decoration: none; transition: transform .2s, background .2s; }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-white { background: #fff; color: var(--blue); }
+        .btn-ghost { border: 2px solid #fff; color: #fff; margin-left: .6rem; }
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f8f9fa;
-        }
+        section { padding: 80px 0; }
+        h2 { font-size: 2.3rem; font-weight: 700; text-align: center; margin-bottom: .6rem; }
+        h2 span { color: var(--green); }
+        .lead { text-align: center; color: var(--gray); max-width: 680px; margin: 0 auto 2.8rem; }
 
-        /* Header */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1000;
-            background: rgba(26, 26, 26, 0.98);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 1.2rem 0;
-        }
+        .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; }
+        .why-card { background: #f6f8fa; border-radius: 14px; padding: 1.6rem; border-top: 4px solid var(--green); }
+        .why-card h3 { font-size: 1.1rem; color: var(--blue); margin-bottom: .4rem; }
+        .why-card p { color: #444; font-size: .95rem; }
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
+        .photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2.5rem; }
+        .photos img { width: 100%; height: 240px; object-fit: cover; border-radius: 12px; display: block; }
 
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+        .roles { background: #f6f8fa; }
+        .role-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
+        .role { background: #fff; border-radius: 14px; padding: 1.8rem; box-shadow: 0 2px 12px rgba(0,0,0,.05); display: flex; flex-direction: column; }
+        .role h3 { font-size: 1.35rem; color: var(--blue); }
+        .tag { display: inline-block; align-self: flex-start; font-size: .8rem; font-weight: 600; color: var(--green); background: #e7f5ee; border-radius: 20px; padding: .15rem .7rem; margin: .5rem 0 1rem; }
+        .role ul { margin: 0 0 1.2rem 1.1rem; color: #444; font-size: .95rem; }
+        .role li { margin-bottom: .35rem; }
+        .role .btn { margin-top: auto; background: var(--green); color: #fff; text-align: center; }
+        .role .btn:hover { background: var(--blue); }
 
-        .logo img {
-            height: 50px;
-        }
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.4rem; counter-reset: s; }
+        .step { text-align: center; padding: 1rem; }
+        .step::before { counter-increment: s; content: counter(s); display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 700; font-size: 1.3rem; margin-bottom: .8rem; }
+        .step h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+        .step p { color: var(--gray); font-size: .93rem; }
 
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-            align-items: center;
-        }
+        .apply { background: linear-gradient(135deg, var(--blue), var(--green)); color: #fff; }
+        .apply h2 span { color: #a7f3d0; }
+        .apply .lead { color: rgba(255,255,255,.9); }
+        form { background: #fff; color: #222; max-width: 760px; margin: 0 auto; border-radius: 16px; padding: 2rem; box-shadow: 0 20px 50px rgba(0,0,0,.2); }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+        label { display: block; font-weight: 600; font-size: .9rem; margin: .9rem 0 .3rem; }
+        input, select, textarea { width: 100%; padding: .75rem .9rem; border: 1.5px solid #d1d5db; border-radius: 9px; font: inherit; font-size: .95rem; }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: var(--blue); }
+        textarea { min-height: 110px; resize: vertical; }
+        .checks { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin-top: .2rem; }
+        .checks label { display: flex; align-items: center; gap: .45rem; font-weight: 500; margin: 0; }
+        .checks input { width: auto; }
+        .hp { position: absolute; left: -9999px; }
+        button[type=submit] { width: 100%; margin-top: 1.5rem; padding: 1rem; border: 0; border-radius: 10px; background: var(--green); color: #fff; font: inherit; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+        button[type=submit]:hover { background: var(--blue); }
+        button[disabled] { opacity: .6; cursor: wait; }
+        .note { font-size: .85rem; color: var(--gray); margin-top: .8rem; text-align: center; }
+        .msg { display: none; margin-top: 1rem; padding: 1rem; border-radius: 10px; font-weight: 500; }
+        .msg.ok { display: block; background: #e7f5ee; color: #065f46; }
+        .msg.err { display: block; background: #fef2f2; color: #991b1b; }
 
-        .nav-links a {
-            color: var(--text-light);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
+        footer { background: var(--darker); color: #cbd5e1; padding: 2.5rem 0; text-align: center; font-size: .9rem; }
+        footer a { color: #4ade80; text-decoration: none; }
+        footer p { margin: .3rem 0; }
 
-        .nav-links a:hover {
-            color: var(--primary-green);
-        }
-
-        .cta-button {
-            background: var(--primary-blue);
-            color: white !important;
-            padding: 0.7rem 1.5rem;
-            border-radius: 8px;
-            transition: var(--transition-smooth);
-        }
-
-        .cta-button:hover {
-            background: var(--primary-green);
-            transform: translateY(-2px);
-        }
-
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(135deg, var(--primary-blue), var(--primary-green));
-            color: white;
-            padding: 150px 0 80px;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 1rem;
-        }
-
-        .hero p {
-            font-size: 1.3rem;
-            max-width: 700px;
-            margin: 0 auto 2rem;
-            opacity: 0.95;
-        }
-
-        /* Why Join Section */
-        .why-join {
-            padding: 80px 0;
-            background: white;
-        }
-
-        .why-join h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: var(--primary-blue);
-        }
-
-        .benefits-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .benefit-card {
-            background: #f8f9fa;
-            padding: 2rem;
-            border-radius: 12px;
-            text-align: center;
-            transition: transform 0.3s;
-        }
-
-        .benefit-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-
-        .benefit-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-
-        .benefit-card h3 {
-            color: var(--primary-blue);
-            margin-bottom: 0.5rem;
-        }
-
-        /* Open Positions */
-        .positions {
-            padding: 80px 0;
-            background: #f8f9fa;
-        }
-
-        .positions h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: var(--primary-blue);
-        }
-
-        .job-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            margin-bottom: 2rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            transition: var(--transition-smooth);
-        }
-
-        .job-card:hover {
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-
-        .job-card h3 {
-            color: var(--primary-blue);
-            font-size: 1.8rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .job-meta {
-            display: flex;
-            gap: 2rem;
-            margin: 1rem 0;
-            color: var(--text-gray);
-            font-size: 0.9rem;
-        }
-
-        .job-meta span {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-
-        .job-description {
-            margin: 1.5rem 0;
-            line-height: 1.8;
-        }
-
-        .job-description ul {
-            margin-left: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .job-description li {
-            margin-bottom: 0.5rem;
-        }
-
-        .apply-btn {
-            background: var(--primary-green);
-            color: white;
-            padding: 0.8rem 2rem;
-            border: none;
-            border-radius: 8px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: var(--transition-smooth);
-            text-decoration: none;
-            display: inline-block;
-        }
-
-        .apply-btn:hover {
-            background: var(--primary-blue);
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        footer {
-            background: var(--darker-bg);
-            color: var(--text-light);
-            padding: 3rem 0 1.5rem;
-            text-align: center;
-        }
-
-        footer a {
-            color: var(--primary-green);
-            text-decoration: none;
-        }
-
-        footer a:hover {
-            color: var(--primary-blue);
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-
-            .nav-links {
-                display: none;
-            }
-
-            .benefits-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .job-meta {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
+        @media (max-width: 860px) {
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--dark); padding: 1rem 0 1.4rem; gap: 1rem; }
+            .nav-links.open { display: flex; }
+            .mobile-menu-toggle { display: block; }
+            .hero { padding: 140px 0 70px; }
+            .hero h1 { font-size: 2.3rem; }
+            .btn-ghost { margin: .8rem 0 0; }
+            h2 { font-size: 1.8rem; }
+            .photos { grid-template-columns: 1fr; }
+            .photos img { height: 220px; }
+            .row { grid-template-columns: 1fr; gap: 0; }
+            form { padding: 1.4rem; }
         }
     </style>
 </head>
 <body>
     <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">
-                    <img src="logo-full.jpg" alt="C4 Ground Control">
-                </a>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="careers.html">Careers</a></li>
-                    <li><a href="index.html#contact" class="cta-button">Contact Us</a></li>
-                </ul>
-            </nav>
-        </div>
+        <nav>
+            <a href="index.html" class="logo"><img src="logo-full.jpg" alt="C4 Ground Control"></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="careers.html" class="active">Work With Us</a></li>
+                <li><a href="index.html#contact" class="cta-button">Get A Quote</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">&#9776;</button>
+        </nav>
     </header>
 
     <section class="hero">
         <div class="container">
-            <h1>Join Our Growing Team</h1>
-            <p>Build a rewarding career with Orlando's premier landscaping company. We're looking for passionate, hardworking individuals who take pride in transforming outdoor spaces.</p>
+            <h1>Work With C4 Ground Control</h1>
+            <p>We install irrigation, sod, landscapes and lighting all over Central Florida, and we're growing. If you show up, work hard and take pride in the finished job, we want to talk to you.</p>
+            <a href="#apply" class="btn btn-white">Apply in 2 minutes</a>
+            <a href="#roles" class="btn btn-ghost">See open roles</a>
         </div>
     </section>
 
-    <section class="why-join">
+    <section>
         <div class="container">
-            <h2>Why Work With C4 Ground Control?</h2>
-            <div class="benefits-grid">
-                <div class="benefit-card">
-                    <h3>Competitive Pay</h3>
-                    <p>Industry-leading wages with performance bonuses and opportunities for advancement</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>Career Growth</h3>
-                    <p>Clear advancement paths from crew member to team lead to project manager</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>Benefits Package</h3>
-                    <p>Health insurance, paid time off, and retirement plans for full-time employees</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>Training & Certification</h3>
-                    <p>Ongoing training and support for industry certifications (irrigation, pesticides, etc.)</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>Modern Equipment</h3>
-                    <p>Work with the best tools and equipment in the industry</p>
-                </div>
-                <div class="benefit-card">
-                    <h3>Great Team Culture</h3>
-                    <p>Family-owned business with a supportive, respectful work environment</p>
-                </div>
+            <h2>Why work <span>with us</span></h2>
+            <p class="lead">We're a family-owned crew, not a giant company. Here's what you get.</p>
+            <div class="why-grid">
+                <div class="why-card"><h3>Year-round work</h3><p>Florida doesn't have an off-season. Irrigation, sod and installs keep us busy twelve months a year.</p></div>
+                <div class="why-card"><h3>Learn a real trade</h3><p>We train you on irrigation repair, controllers, valves and installs. Skills that pay for the rest of your career.</p></div>
+                <div class="why-card"><h3>Room to move up</h3><p>Crew member to tech to crew lead. Show us what you can do and you'll get more responsibility and more pay.</p></div>
+                <div class="why-card"><h3>Good equipment</h3><p>Mini skid steers, trenchers and the right tools, so the work gets done right without wearing you out.</p></div>
+            </div>
+            <div class="photos">
+                <img src="images/team/team-controller-check.webp" alt="C4 tech checking an irrigation controller" loading="lazy">
+                <img src="images/crew-install.jpg" alt="C4 crew on a landscape install" loading="lazy">
+                <img src="images/team/team-sprinkler-check-2.webp" alt="C4 tech checking sprinkler heads" loading="lazy">
             </div>
         </div>
     </section>
 
-    <section class="positions">
+    <section class="roles" id="roles">
         <div class="container">
-            <h2>Open Positions</h2>
-
-            <div class="job-card">
-                <h3>Irrigation Technician</h3>
-                <div class="job-meta">
-                    <span>Orlando, FL</span>
-                    <span>Full-Time</span>
-                    <span>$18-$25/hr based on experience</span>
-                </div>
-                <div class="job-description">
-                    <p><strong>We're seeking an experienced irrigation technician to join our team!</strong></p>
-                    <p><strong>Responsibilities:</strong></p>
+            <h2>Open <span>roles</span></h2>
+            <p class="lead">Full-time positions based in Sanford / Orlando. Pay is based on experience. We'll go over the numbers on the phone.</p>
+            <div class="role-grid">
+                <div class="role">
+                    <h3>Irrigation Technician</h3>
+                    <span class="tag">Full-time</span>
                     <ul>
-                        <li>Install, repair, and maintain irrigation systems</li>
-                        <li>Troubleshoot controller and valve issues</li>
-                        <li>Perform system audits and efficiency upgrades</li>
-                        <li>Work with residential and commercial clients</li>
-                    </ul>
-                    <p><strong>Requirements:</strong></p>
-                    <ul>
-                        <li>2+ years irrigation experience preferred</li>
+                        <li>Repair and install sprinkler systems: heads, valves, pipe, controllers</li>
+                        <li>Troubleshoot zones and wiring, and walk customers through the fix</li>
+                        <li>Irrigation experience is a big plus. Hunter, Rain Bird or Toro.</li>
                         <li>Valid driver's license</li>
-                        <li>Knowledge of Hunter, Rain Bird, or Toro systems</li>
-                        <li>Ability to work outdoors in Florida weather</li>
                     </ul>
+                    <a href="#apply" class="btn" data-role="Irrigation Technician">Apply for this role</a>
                 </div>
-                <a href="index.html#contact" class="apply-btn">Apply Now</a>
+                <div class="role">
+                    <h3>Landscape &amp; Sod Crew Member</h3>
+                    <span class="tag">Full-time</span>
+                    <ul>
+                        <li>Sod removal and install, grading, planting, mulch and rock</li>
+                        <li>Run hand tools and power equipment. We'll train you.</li>
+                        <li>Able to lift 50 lbs and work outside in Florida heat</li>
+                        <li>Reliable ride to the shop every morning</li>
+                    </ul>
+                    <a href="#apply" class="btn" data-role="Landscape & Sod Crew Member">Apply for this role</a>
+                </div>
+                <div class="role">
+                    <h3>Crew Lead</h3>
+                    <span class="tag">Full-time</span>
+                    <ul>
+                        <li>Run a 2-4 person crew and keep the job on plan</li>
+                        <li>Read landscape and irrigation plans</li>
+                        <li>3+ years in landscaping or irrigation, and some time leading a crew</li>
+                        <li>Valid driver's license. Trailer experience is a plus.</li>
+                    </ul>
+                    <a href="#apply" class="btn" data-role="Crew Lead">Apply for this role</a>
+                </div>
             </div>
+        </div>
+    </section>
 
-            <div class="job-card">
-                <h3>Landscape Crew Member</h3>
-                <div class="job-meta">
-                    <span>Orlando, FL</span>
-                    <span>Full-Time</span>
-                    <span>$15-$20/hr based on experience</span>
-                </div>
-                <div class="job-description">
-                    <p><strong>Join our hardworking landscape crew!</strong></p>
-                    <p><strong>Responsibilities:</strong></p>
-                    <ul>
-                        <li>Sod installation and grading</li>
-                        <li>Plant installation and mulching</li>
-                        <li>Hardscape installation (pavers, walkways)</li>
-                        <li>Operate hand tools and power equipment</li>
-                    </ul>
-                    <p><strong>Requirements:</strong></p>
-                    <ul>
-                        <li>1+ year landscaping experience (or strong willingness to learn)</li>
-                        <li>Reliable transportation</li>
-                        <li>Ability to lift 50+ lbs</li>
-                        <li>Team player with strong work ethic</li>
-                    </ul>
-                </div>
-                <a href="index.html#contact" class="apply-btn">Apply Now</a>
+    <section>
+        <div class="container">
+            <h2>How it <span>works</span></h2>
+            <p class="lead">No long application and no runaround.</p>
+            <div class="steps">
+                <div class="step"><h3>Apply here</h3><p>Fill out the short form below. It takes about 2 minutes.</p></div>
+                <div class="step"><h3>Quick phone call</h3><p>We'll call or text you, usually within a couple of business days.</p></div>
+                <div class="step"><h3>Meet the crew</h3><p>Come out, meet us and see the work.</p></div>
+                <div class="step"><h3>Start working</h3><p>Paperwork, gear and your first day on the crew.</p></div>
             </div>
+        </div>
+    </section>
 
-            <div class="job-card">
-                <h3>Landscape Crew Leader</h3>
-                <div class="job-meta">
-                    <span>Orlando, FL</span>
-                    <span>Full-Time</span>
-                    <span>$20-$28/hr + bonuses</span>
+    <section class="apply" id="apply">
+        <div class="container">
+            <h2>Apply <span>now</span></h2>
+            <p class="lead">Rather talk? Call or text <a href="tel:+14079745864" style="color:#fff;font-weight:600">(407) 974-5864</a> and say you're asking about a job.</p>
+            <form id="applyForm" novalidate>
+                <div class="row">
+                    <div><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required></div>
+                    <div><label for="phone">Phone *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
                 </div>
-                <div class="job-description">
-                    <p><strong>Lead our landscape installation crews to success!</strong></p>
-                    <p><strong>Responsibilities:</strong></p>
-                    <ul>
-                        <li>Manage 2-4 person crews on job sites</li>
-                        <li>Interpret landscape plans and execute installations</li>
-                        <li>Ensure quality, safety, and efficiency standards</li>
-                        <li>Communicate with clients and office staff</li>
-                        <li>Train and mentor crew members</li>
-                    </ul>
-                    <p><strong>Requirements:</strong></p>
-                    <ul>
-                        <li>3+ years landscaping experience</li>
-                        <li>Previous leadership/supervisory experience</li>
-                        <li>Valid driver's license (CDL a plus)</li>
-                        <li>Strong communication and problem-solving skills</li>
-                        <li>Knowledge of Florida plants and horticulture</li>
-                    </ul>
+                <div class="row">
+                    <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+                    <div><label for="city">City you live in *</label><input id="city" name="city" required></div>
                 </div>
-                <a href="index.html#contact" class="apply-btn">Apply Now</a>
-            </div>
-
-            <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: white; border-radius: 12px;">
-                <h3 style="color: var(--primary-blue); margin-bottom: 1rem;">Don't See Your Role?</h3>
-                <p style="margin-bottom: 1.5rem;">We're always looking for talented individuals. Send us your resume and tell us how you can contribute to our team!</p>
-                <a href="index.html#contact" class="apply-btn">Submit General Application</a>
-            </div>
+                <div class="row">
+                    <div><label for="role">Role you want *</label>
+                        <select id="role" name="role" required>
+                            <option value="">Pick one</option>
+                            <option>Irrigation Technician</option>
+                            <option>Landscape &amp; Sod Crew Member</option>
+                            <option>Crew Lead</option>
+                            <option>Not sure - any role</option>
+                        </select></div>
+                    <div><label for="experience">Years in landscaping / irrigation *</label>
+                        <select id="experience" name="experience" required>
+                            <option value="">Pick one</option>
+                            <option>None - ready to learn</option>
+                            <option>Less than 1 year</option>
+                            <option>1-3 years</option>
+                            <option>3-5 years</option>
+                            <option>5+ years</option>
+                        </select></div>
+                </div>
+                <label>Check what applies</label>
+                <div class="checks">
+                    <label><input type="checkbox" name="license" value="yes"> Valid driver's license</label>
+                    <label><input type="checkbox" name="transport" value="yes"> Reliable ride to work</label>
+                    <label><input type="checkbox" name="irrigation" value="yes"> Irrigation experience</label>
+                    <label><input type="checkbox" name="equipment" value="yes"> Run skid steer / trencher</label>
+                </div>
+                <label for="start">When can you start?</label>
+                <select id="start" name="start">
+                    <option>Right away</option>
+                    <option>In 2 weeks</option>
+                    <option>In a month or more</option>
+                </select>
+                <label for="message">Tell us about yourself and your past work</label>
+                <textarea id="message" name="message" placeholder="Where you've worked, what you're good at, anything we should know"></textarea>
+                <input class="hp" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button type="submit" id="submitBtn">Send my application</button>
+                <div class="msg" id="formMsg" role="status"></div>
+                <p class="note">We only use this to contact you about a job at C4 Ground Control.</p>
+            </form>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <p>&copy; 2024 C4 Ground Control. All rights reserved.</p>
-            <p style="margin-top: 1rem;"><a href="index.html">Home</a> | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+            <p><strong>C4 Ground Control</strong> &middot; Irrigation, sod, landscaping &amp; lighting &middot; Central Florida</p>
+            <p><a href="tel:+14079745864">(407) 974-5864</a> &middot; info@c4groundcontrol.com</p>
+            <p><a href="index.html">Home</a> &middot; <a href="services.html">Services</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a></p>
+            <p>&copy; <span id="yr">2026</span> C4 Ground Control LLC</p>
         </div>
     </footer>
+
+    <script>
+        document.getElementById('yr').textContent = new Date().getFullYear();
+        const nav = document.getElementById('navLinks');
+        document.getElementById('mobileMenuToggle').addEventListener('click', () => nav.classList.toggle('open'));
+        document.querySelectorAll('[data-role]').forEach(a => a.addEventListener('click', () => {
+            document.getElementById('role').value = a.dataset.role;
+        }));
+        const form = document.getElementById('applyForm'), btn = document.getElementById('submitBtn'), msg = document.getElementById('formMsg');
+        form.addEventListener('submit', async (ev) => {
+            ev.preventDefault();
+            msg.className = 'msg';
+            const f = new FormData(form);
+            const need = ['name', 'phone', 'city', 'role', 'experience'];
+            const missing = need.filter(k => !String(f.get(k) || '').trim());
+            if (missing.length) { msg.className = 'msg err'; msg.textContent = 'Please fill in your name, phone, city, the role and your experience.'; return; }
+            const data = Object.fromEntries(f.entries());
+            ['license', 'transport', 'irrigation', 'equipment'].forEach(k => data[k] = f.get(k) === 'yes');
+            btn.disabled = true; btn.textContent = 'Sending...';
+            try {
+                const r = await fetch('/api/apply', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+                const j = await r.json().catch(() => ({}));
+                if (!r.ok || !j.success) throw new Error(j.error || 'failed');
+                form.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = true);
+                msg.className = 'msg ok';
+                msg.textContent = 'Got it - thanks, ' + String(data.name).split(' ')[0] + '! We\'ll call or text you soon. If it\'s been a few days, text (407) 974-5864.';
+                btn.textContent = 'Application sent';
+            } catch (e) {
+                btn.disabled = false; btn.textContent = 'Send my application';
+                msg.className = 'msg err';
+                msg.innerHTML = 'Something went wrong sending that. Please call or text <a href="tel:+14079745864">(407) 974-5864</a> and we\'ll get you set up.';
+            }
+        });
+    </script>
 </body>
 </html>

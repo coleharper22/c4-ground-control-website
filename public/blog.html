@@ -215,7 +215,7 @@
             </div>
             <div class="footer-section">
                 <h3>Contact</h3>
-                <p>(407) 974-5864</p>
+                <p><a href="tel:+14079745864" style="color:inherit">(407) 974-5864</a></p>
                 <p>cole@c4groundcontrol.com</p>
                 <p>Orlando, FL</p>
             </div>
@@ -258,5 +258,13 @@
         
         loadBlogPosts();
     </script>
+
+    <!-- Mobile tap-to-call button -->
+    <a id="c4-call-fab" href="tel:+14079745864" aria-label="Call C4 Ground Control">Call (407) 974-5864</a>
+    <style>
+      #c4-call-fab{display:none;position:fixed;left:16px;width:calc(100% - 32px);box-sizing:border-box;margin:0;bottom:16px;z-index:9999;background:#2E8B3A;color:#fff;
+        font-weight:700;font-size:18px;text-align:center;padding:14px 16px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+      @media (max-width:768px){#c4-call-fab{display:block}body{padding-bottom:76px}}
+    </style>
 </body>
 </html>

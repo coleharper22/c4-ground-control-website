@@ -18,6 +18,10 @@ module.exports = async (req, res) => {
     return res.status(405).json({ success: false, error: 'Method not allowed' });
   }
 
+  if (!process.env.HCP_API_KEY) {
+    console.error('submit-lead: HCP_API_KEY is not set in Vercel');
+    return res.status(500).json({ success: false, error: 'Not configured' });
+  }
   try {
     const { name, email, phone, service, message } = req.body;
 
@@ -51,7 +55,7 @@ module.exports = async (req, res) => {
         path: '/leads',
         method: 'POST',
         headers: {
-          'Authorization': 'Token 10d6d33f386e4d0d9eba59e89313c53d',
+          'Authorization': `Token ${process.env.HCP_API_KEY}`,
           'Content-Type': 'application/json',
           'Content-Length': Buffer.byteLength(hcpData)
         }

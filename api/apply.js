@@ -62,7 +62,6 @@ module.exports = async (req, res) => {
       email: clean(b.email, 120) || undefined,
       mobile_number: phone,
       notifications_enabled: false,
-      lead_source: 'Website - Careers',
       tags: ['Candidate', 'Website applicant', role],
       notes,
     });

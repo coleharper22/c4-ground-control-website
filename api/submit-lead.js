@@ -1,4 +1,6 @@
 const https = require('https');
+// Vercel variable was saved as HCPAPIKEY (underscores dropped) - accept either name.
+const HCP_KEY = process.env.HCP_API_KEY || process.env.HCPAPIKEY;
 const fs = require('fs');
 const path = require('path');
 
@@ -18,7 +20,7 @@ module.exports = async (req, res) => {
     return res.status(405).json({ success: false, error: 'Method not allowed' });
   }
 
-  if (!process.env.HCP_API_KEY) {
+  if (!HCP_KEY) {
     console.error('submit-lead: HCP_API_KEY is not set in Vercel');
     return res.status(500).json({ success: false, error: 'Not configured' });
   }
@@ -55,7 +57,7 @@ module.exports = async (req, res) => {
         path: '/leads',
         method: 'POST',
         headers: {
-          'Authorization': `Token ${process.env.HCP_API_KEY}`,
+          'Authorization': `Token ${HCP_KEY}`,
           'Content-Type': 'application/json',
           'Content-Length': Buffer.byteLength(hcpData)
         }

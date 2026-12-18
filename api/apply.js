@@ -3,6 +3,8 @@
 // (so applicants never get customer texts or emails), plus the role tag, same as hiring candidates added by hand.
 // The HCP key comes from the Vercel environment variable HCP_API_KEY - it is never written in this file.
 const https = require('https');
+// Vercel variable was saved as HCPAPIKEY (underscores dropped) - accept either name.
+const HCP_KEY = process.env.HCP_API_KEY || process.env.HCPAPIKEY;
 
 function hcp(path, body) {
   return new Promise((resolve, reject) => {
@@ -10,7 +12,7 @@ function hcp(path, body) {
     const req = https.request({
       hostname: 'api.housecallpro.com', path, method: 'POST',
       headers: {
-        Authorization: `Token ${process.env.HCP_API_KEY}`,
+        Authorization: `Token ${HCP_KEY}`,
         'Content-Type': 'application/json',
         'Content-Length': Buffer.byteLength(data),
       },
@@ -39,7 +41,7 @@ module.exports = async (req, res) => {
     if (!name || !phone || !city || !role || !experience) {
       return res.status(400).json({ success: false, error: 'Missing required fields' });
     }
-    if (!process.env.HCP_API_KEY) {
+    if (!HCP_KEY) {
       console.error('apply: HCP_API_KEY is not set in Vercel');
       return res.status(500).json({ success: false, error: 'Not configured' });
     }

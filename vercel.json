@@ -16,8 +16,13 @@
       "permanent": true
     },
     {
-      "source": "/blog/2026-09-07-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
-      "destination": "/blog/2026-08-25-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
+      "source": "/blog/2026-08-25-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
+      "destination": "/blog/2026-09-07-landscape-lighting-ideas-to-transform-your-orlando-outdoor-space",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-09-28-diy-vs.-professional-irrigation-what-orlando-homeowners-need-to-know",
+      "destination": "/blog/2026-09-28-diy-vs-professional-irrigation-what-orlando-homeowners-need-to-know",
       "permanent": true
     }
   ],

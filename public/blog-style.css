@@ -1,0 +1,51 @@
+/* C4 Ground Control - blog post styles */
+:root{--blue:#0D5CB8;--green:#006B3F;--ink:#1d2433;--gray:#5b6472;--line:#e4e8ee;--bg:#f6f8fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.7;font-size:17px}
+a{color:var(--blue)}
+img{max-width:100%;height:auto;display:block}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+body>header{background:#0d0d0d;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+body>header nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px;flex-wrap:wrap}
+.logo img{height:52px;width:auto;border-radius:4px}
+.nav-links{list-style:none;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.nav-links a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:hover{color:#7fb6ff}
+.cta-button,.btn-primary{display:inline-block;background:var(--green);color:#fff!important;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:700}
+.cta-button:hover,.btn-primary:hover{background:#00502f}
+.blog-post{padding:48px 0 64px}
+.blog-post>.container{max-width:780px}
+.post-header{margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:20px}
+.post-meta{display:flex;gap:14px;align-items:center;font-size:14px;color:var(--gray);margin-bottom:12px;flex-wrap:wrap}
+.category{background:var(--blue);color:#fff;padding:3px 10px;border-radius:20px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+.post-header h1{font-size:clamp(28px,4.5vw,40px);line-height:1.2;color:#0d1b2e}
+.featured-image,.hero-image{margin:0 0 28px;border-radius:10px;overflow:hidden}
+.caption{font-size:14px;color:var(--gray);margin-top:6px}
+.post-content h2{font-size:26px;margin:40px 0 14px;color:var(--green)}
+.post-content h3{font-size:20px;margin:28px 0 10px}
+.post-content h4{font-size:17px;margin:20px 0 8px}
+.post-content p{margin:0 0 18px}
+.post-content .lead,.post-intro{font-size:20px;color:#344055}
+.post-content ul,.post-content ol{margin:0 0 20px 24px}
+.post-content li{margin-bottom:8px}
+.post-content hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta-box{background:linear-gradient(135deg,var(--green),var(--blue));color:#fff;border-radius:12px;padding:30px;margin:40px 0;text-align:center}
+.cta-box h3{color:#fff;margin:0 0 10px;font-size:24px}
+.cta-box p{color:#eef4ff}
+.cta-box .btn-primary{background:#fff;color:var(--green)!important;margin-top:6px}
+.cta-phone{font-size:20px;font-weight:700}
+.cta-phone a{color:#fff}
+.author-bio,.post-footer{background:var(--bg);border-left:4px solid var(--green);padding:20px 24px;border-radius:8px;margin:32px 0}
+.related-posts{margin:36px 0}
+.related-posts ul{list-style:none;margin:0}
+.related-posts li{border-bottom:1px solid var(--line);padding:10px 0}
+.related-posts a{text-decoration:none;font-weight:600}
+body>footer{background:#0d0d0d;color:#c8ccd2;padding:44px 0 24px;font-size:15px}
+.footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.footer-section h3,.footer-section h4{color:#fff;margin-bottom:10px}
+.footer-section ul{list-style:none}
+.footer-section li{margin-bottom:6px}
+body>footer a{color:#c8ccd2;text-decoration:none}
+body>footer a:hover{color:#fff}
+.footer-bottom,.copyright{border-top:1px solid #2a2a2a;margin-top:28px;padding-top:16px;text-align:center;font-size:13px;color:#8a9099}
+@media(max-width:640px){body{font-size:16px}.nav-links{gap:12px}.nav-links a{font-size:14px}.blog-post{padding:28px 0 44px}}
